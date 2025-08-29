@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MM&C</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="fx"></canvas>
+  <div class="card" id="card">
+    <header>
+      <div class="heart" aria-hidden="true">
+        <svg width="60" height="60" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 21s-7.5-4.35-9.4-8.72C1.57 8.7 3.71 6 6.65 6c1.74 0 3.07.86 4 2.11C11.58 6.86 12.91 6 14.65 6c2.94 0 5.08 2.7 4.05 6.28C19.5 16.65 12 21 12 21z" fill="url(#g)"/>
+          <defs>
+            <linearGradient id="g" x1="0" y1="0" x2="24" y2="24" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#ff4d6d"/>
+              <stop offset="1" stop-color="#ff9db0"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+      <h1>Hay un mensajito secreto para ti</h1>
+      <p class="sub">Escribe la contraseña, por favor 🌙</p>
+    </header>
+
+    <div class="content">
+      <div class="gate" id="gate" data-hint="Es la primer canción que yo sentí que era de ambos, esta en nuestra playlist.">
+        <label for="pw">Contraseña</label>
+        <div class="row">
+          <input id="pw" type="password" inputmode="text" autocomplete="off" placeholder="Escribe aquí..." aria-describedby="hint" />
+          <button id="open">Abrir</button>
+        </div>
+        <div class="hint" id="hint">Pista: <span id="hintText">Es la primer canción que yo sentí que era de ambos, esta en nuestra playlist.</span></div>
+        <div class="error" id="error" role="status" aria-live="polite"></div>
+      </div>
+
+      <div class="letter" id="letter" aria-hidden="true">
+        <div class="paper">
+          <h2>¡Hola, Chriss!💗</h2>
+          <p>Lo diverto de esto es querer que hagas memoria, no todo puede ser tan fácil, ¿no? Pero aquí va mi carta:</p>
+          <p>Nunca nada será suficiente para expresar lo que tú me haces sentir, lo mucho que te quiero, y lo feliz que me haces. Jamás pensé que las cosas se darían contigo, jamás imaginé que me dieras tanta paz y amor.</p>
+          <p>Maldita distancia, lo sé. Y créeme que a pesar de ella, siempre estaré contigo en espíritu (¿Te llegan mis vibras? JAJAJA).</p>
+          <p>Nunca voy a entender porque fui yo, ni que viste en mi pero por favor, nunca dejes de verme como tu persona, porque yo jamás dejaré de verte como mi persona.</p>
+          <p>No tienes idea de las ganas que tengo de comerme al mundo, contigo a mi lado. Desde ir a un concierto, hasta ir a un parque de diversiones, o simplemente quedarnos en casa viendo una serie. Con emprendimientos, con viajes, con todo lo que se nos ocurra.</p>
+          <p>No sé que vaya a ser de mi, porque las cosas no siempre salen como yo quiero, pero si quisiera que te quedes conmigo, y si no soy tu último amor, al menos que siempre me recuerdes con mucho cariño.</p>
+          <p>¿Parece muy intenso para lo poco que llevamos? Lo sé, pero creeme que no había tenido una conexión así con nadie. En fin, cierro con eso, de mi parte solo quiero que sepas que siempre estaré aquí para ti.</p>
+          <p class="sign">Con todo mi amor,<br/>— Marissa Mayte GN</p>
+        </div>
+        <p class="small">(Puedes guardar esta página para volver a leerla cuando quieras 💗)</p>
+      </div>
+    </div>
+
+    <footer>
+      <span class="pill" id="setHint">Ver pista</span>
+      <span class="pill" id="reset">Volver a bloquear</span>
+    </footer>
+  </div>
+
+  <script src="funciones.js"></script>
+</body>
+</html>
